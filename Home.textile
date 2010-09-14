@@ -1,0 +1,3 @@
+This is a forked repository. Have a look at
+        "progit's progit wiki":/progit/progit
+        for more information.
