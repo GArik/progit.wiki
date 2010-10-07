@@ -6,6 +6,7 @@ h2. СТАТУС
 
 Глава 3 -- в процессе. Осталось перевести Rebasing и Summary.
 "GArik":http://github.com/GArik, "odin793":http://github.com/odin793.
+беру на себя (odin793) rebasing. по крайней мере начало.
 
 Глава 4 -- большая часть переведена.
 ??
