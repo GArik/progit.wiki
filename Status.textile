@@ -12,7 +12,7 @@ h2. СТАТУС
 над ним работает "odin793":http://github.com/odin793
 
 Глава 6 -- перевод начат.
-в данный момент активность никто не проявляет.
+над ним работает "GArik":http://github.com/GArik
 
 Глава 7 -- перевод начат.
 над ним работает "JohnySilver7":http://github.com/JohnySilver7
