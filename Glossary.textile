@@ -22,6 +22,7 @@ branch -- ветка | бр[аэ]нч
 
 checkout -- [vissi] "переключиться" (check out another branch)
 refspec -- ??
+topic branch -- ??
 
 cherry picking -- ??
 
