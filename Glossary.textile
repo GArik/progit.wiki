@@ -20,7 +20,7 @@ alias -- псевдоним
 branch -- ветка | бр[аэ]нч
 [GA] ветка, только так
 
-checkout -- ??
+checkout -- [vissi] "переключиться" (check out another branch)
 
 cherry picking -- ??
 
