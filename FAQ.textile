@@ -12,14 +12,14 @@ h2. ЧАСТО ЗАДАВАЕМЫЕ ВОПРОСЫ
 В: Как узнать о последних изменениях в переводах.
 О: Лучше всего прописать себе в удалённые серверы адреса других переводчиков с помощью @git remote add@:
 ```console
+git remote add  progit   git://github.com/progit/progit.git
 git remote add  1793  git://github.com/odin793/progit.git
-git remote add  doctor-lg git://github.com/doctor-lg/progit.git
+git remote add  boobaloo  git://github.com/boobaloo/progit.git
 git remote add  GArik git://github.com/GArik/progit.git
 git remote add  limansky  git://github.com/limansky/progit.git
-git remote add  progit   git://github.com/progit/progit.git
 git remote add  slavuta  git://github.com/slavuta/progit.git
 git remote add  thegeekbird  git://github.com/thegeekbird/progit.git
-git remote add  boobaloo  git://github.com/boobaloo/progit.git
+git remote add  vissi  git://github.com/vissi/progit.git
 ```
 Тогда каждый раз при выполнении @git remote update@ вы будете получать последние обновления. Посмотреть на изменения можно командой @gitk --all@. Также GitHub предоставляет возможность следить за другими проектами или разработчиками. Перейдите на страницу интересующего проекта и нажмите кнопку "View" справа вверху. GitHub предоставляет возможность получать все новости, на которые вы подписались, по Atom и по почте.
 
