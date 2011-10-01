@@ -16,8 +16,7 @@ h2. СТАТУС
 Глава 7 -- перевод начат.
 над ним работает "GArik":http://github.com/GArik
 
-Глава 8 -- закончено. требуется вычитка.
-"boobaloo":http://github.com/boobaloo
+Глава 8 -- закончено.
 
-Глава 9 -- перевод начат.
-над ним работает "vissi":https://github.com/vissi
+Глава 9 -- перевод начат. требуется вычитка.
+"vissi":https://github.com/vissi
