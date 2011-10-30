@@ -156,11 +156,8 @@ summary -- резюме | итог
 
 reference -- ссылка
 
-"gateway drug"
-[GA] Вот такое предложение в начале восьмой главы: "The Subversion bridge is the gateway drug to the DVCS world". 
-[vissi] Это расхожее выражение означает более лёгкий наркотик на этапе перехода к более тяжелому, "ворота". Я бы перевёл так: Subversion -- это ворота в мир распределенных систем контроля версий.
-
 developer mailing list
 контекст: "However, many larger public projects accept patches via a developer mailing list, so I’ll go over an example of that now."
 [odin793] переводить дословно developer и mailing list - получается глупо - список рассылки разработчиков.
 предлагаю что-то типа "список адресов разработчиков".
+[GA] всегда по-русски пишут "список рассылки для разработчиков".
