@@ -1,6 +1,6 @@
 Здесь находится форк проекта "Pro Git":/progit/progit. Этот форк предназначен для координации перевода книги на русский язык.
 
-Последняя версия перевода книги за 27.11.2012 доступна в форматах "pdf":https://github.com/downloads/GArik/progit/progit.ru.v1.1.pdf, "epub":https://github.com/downloads/GArik/progit/progit.ru.v1.1.epub и "mobi":https://github.com/downloads/GArik/progit/progit.ru.v1.1.mobi. Также доступна "онлайн-версия":http://git-scm.com/book/ru/ перевода, но она может быть устаревшей.
+Последняя версия перевода книги за 27.11.2012 доступна в форматах "pdf":https://github.com/downloads/GArik/progit/progit.ru.v1.1.1.pdf, "epub":https://github.com/downloads/GArik/progit/progit.ru.v1.1.epub и "mobi":https://github.com/downloads/GArik/progit/progit.ru.v1.1.mobi. Также доступна "онлайн-версия":http://git-scm.com/book/ru/ перевода, но она может быть устаревшей.
 
 На страничке [[Glossary]] доступен словарь для переводчика. Там находятся рекомендуемые варианты переводов, различные соглашения. Предложения, замечания, пожелания можно и нужно оставлять прямо там.
 
